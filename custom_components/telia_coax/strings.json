@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Telia coax router",
+        "description": "For Telia's cable (coax) routers, such as the Sagemcom F@st 3890 v3 from Get. Use the same login as the router's web page.",
+        "data": {
+          "host": "IP address",
+          "username": "Username",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Log in to the Telia coax router again",
+        "description": "The router at {host} rejected the stored username or password.",
+        "data": {
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Wrong username or password",
+      "too_many_attempts": "The router refuses logins right now (too many attempts or sessions). Wait a while and try again",
+      "cannot_connect": "Could not connect to the router",
+      "no_access": "Logged in, but this user cannot read the router's status. Use the router's admin user",
+      "unexpected_response": "The router gave an unexpected answer. Its firmware may differ. See the log for details",
+      "unknown": "Unexpected error. See the log for details"
+    },
+    "abort": {
+      "already_configured": "This router is already set up",
+      "reauth_successful": "The login was updated"
+    }
+  }
+}

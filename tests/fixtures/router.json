@@ -1,0 +1,117 @@
+{
+  "_comment": "Values as read from a real Sagemcom F@st 3890 v3 (firmware FAST3890V3_GET-SIP_sw22.76.19.22p-26), keyed by xpath, already unwrapped. Anonymised: MACs, public IPs, names, SSIDs, serial. Hosts, downstreams and Wi-Fi clients are trimmed to a few representative entries.",
+  "Device/DeviceInfo/ModelName": "FAST3890V3_GET-SIP",
+  "Device/DeviceInfo/ProductClass": "FAST3890V3",
+  "Device/DeviceInfo/Manufacturer": "Sagemcom",
+  "Device/DeviceInfo/SoftwareVersion": "FAST3890V3_GET-SIP_sw22.76.19.22p-26",
+  "Device/DeviceInfo/HardwareVersion": "3.0",
+  "Device/DeviceInfo/SerialNumber": "SN0000000000000",
+  "Device/DeviceInfo/MACAddress": "02:00:00:00:00:FF",
+  "Device/DeviceInfo/RouterName": "Get-000000",
+  "Device/DeviceInfo/UpTime": 1958216,
+  "Device/DeviceInfo/RebootCount": 39,
+  "Device/DeviceInfo/MemoryStatus": {
+    "Total": 296828,
+    "Free": 56820,
+    "CommitLimit": 148412,
+    "CommittedAS": 228356,
+    "Cached": 102568,
+    "Available": 95884,
+    "FreeMemoryPercentage": 19
+  },
+  "Device/DeviceInfo/ProcessStatus/LoadAverage": {
+    "Load1": 0.035156,
+    "Load5": 0.010742,
+    "Load15": 0.012695
+  },
+  "Device/DeviceInfo/TemperatureStatus/TemperatureSensors": [
+    {"uid": 1, "Alias": "mainSensor", "Enable": false, "Status": "DISABLED", "Value": 56, "Name": ""},
+    {"uid": 2, "Alias": "blvSensor1", "Enable": false, "Status": "DISABLED", "Value": 25, "Name": ""}
+  ],
+  "Device/IP/Interfaces/Interface[Alias='IP_DATA']": {
+    "uid": 2,
+    "Enable": true,
+    "StoppedBy": "",
+    "Status": "UP",
+    "Alias": "IP_DATA",
+    "Name": "Device/IP/Interfaces/Interface[IP_DATA]",
+    "LastChange": 1956541,
+    "LowerLayers": "Device/Ethernet/Links/Link[ETHLNK_DATA]",
+    "IfcName": "BR_DATA",
+    "IPv4Enable": true,
+    "IPv6Enable": true,
+    "Type": "NORMAL",
+    "CurrentMTUSize": 1978,
+    "IPv4Addresses": [
+      {"uid": 1, "Enable": true, "Alias": "IP_DATA_ADDRESS", "IPAddress": "203.0.113.45", "SubnetMask": "255.255.240.0", "IPGateway": "203.0.113.1", "Dns": "198.51.100.1,198.51.100.2", "AddressingType": "DHCP", "Status": "ENABLED"}
+    ],
+    "IPv6Addresses": [
+      {"uid": 1, "Enable": true, "Status": "ENABLED", "IPAddressStatus": "PREFERRED", "Alias": "LINK_LOCAL", "IPAddress": "fe80::200:ff:fe00:ff", "Origin": "AUTOCONFIGURED", "IPv6Type": "Unknown"},
+      {"uid": 9, "Enable": true, "Status": "ENABLED", "IPAddressStatus": "PREFERRED", "Alias": "DHCPV6_2", "IPAddress": "2001:db8:0:4::45", "Origin": "DHCPV6", "IPv6Type": "GUA"}
+    ],
+    "IPv6Prefixes": [],
+    "Stats": {
+      "BytesSent": "1512199890",
+      "BytesReceived": "4644764612",
+      "PacketsSent": "4614009",
+      "PacketsReceived": "7306120",
+      "ErrorsSent": 0,
+      "ErrorsReceived": 0,
+      "DiscardPacketsSent": 0,
+      "DiscardPacketsReceived": 0
+    }
+  },
+  "Device/Docsis/CableModem/Status": "OPERATIONAL",
+  "Device/Docsis/CableModem/Downstreams": [
+    {"uid": 1, "ChannelID": 19, "LockStatus": true, "Frequency": 650000000, "SNR": 43, "PowerLevel": 3.8, "Modulation": "Qam256", "BandWidth": 8000000, "UnerroredCodewords": 2305038694, "CorrectableCodewords": 17, "UncorrectableCodewords": 0, "SymbolRate": 6952},
+    {"uid": 2, "ChannelID": 1, "LockStatus": true, "Frequency": 474000000, "SNR": 44, "PowerLevel": 5.1, "Modulation": "Qam256", "BandWidth": 8000000, "UnerroredCodewords": 2288265466, "CorrectableCodewords": 58, "UncorrectableCodewords": 0, "SymbolRate": 6952},
+    {"uid": 3, "ChannelID": 2, "LockStatus": true, "Frequency": 482000000, "SNR": 43, "PowerLevel": 5, "Modulation": "Qam256", "BandWidth": 8000000, "UnerroredCodewords": 2288611924, "CorrectableCodewords": 48, "UncorrectableCodewords": 0, "SymbolRate": 6952},
+    {"uid": 4, "ChannelID": 3, "LockStatus": true, "Frequency": 490000000, "SNR": 44, "PowerLevel": 5, "Modulation": "Qam256", "BandWidth": 8000000, "UnerroredCodewords": 2288617390, "CorrectableCodewords": 18, "UncorrectableCodewords": 0, "SymbolRate": 6952},
+    {"uid": 5, "ChannelID": 4, "LockStatus": true, "Frequency": 498000000, "SNR": 44, "PowerLevel": 4.9, "Modulation": "Qam256", "BandWidth": 8000000, "UnerroredCodewords": 2288622272, "CorrectableCodewords": 18, "UncorrectableCodewords": 0, "SymbolRate": 6952},
+    {"uid": 25, "ChannelID": 159, "LockStatus": true, "Frequency": 825000000, "SNR": 43, "PowerLevel": 4.2, "Modulation": "64-QAM4K-QAM2K-QAM", "BandWidth": 168000000, "UnerroredCodewords": 1146403749, "CorrectableCodewords": 3539041108, "UncorrectableCodewords": 21, "SymbolRate": 0}
+  ],
+  "Device/Docsis/CableModem/Upstreams": [
+    {"uid": 1, "ChannelID": 9, "LockStatus": true, "Frequency": 50950000, "SymbolRate": 5120, "PowerLevel": 44, "Modulation": "atdma", "ProfileID31": "", "Modulation31": "", "Frequency31": ""},
+    {"uid": 2, "ChannelID": 10, "LockStatus": true, "Frequency": 44550000, "SymbolRate": 5120, "PowerLevel": 43, "Modulation": "atdma", "ProfileID31": "", "Modulation31": "", "Frequency31": ""},
+    {"uid": 3, "ChannelID": 11, "LockStatus": true, "Frequency": 37650000, "SymbolRate": 5120, "PowerLevel": 42, "Modulation": "atdma", "ProfileID31": "", "Modulation31": "", "Frequency31": ""},
+    {"uid": 4, "ChannelID": 12, "LockStatus": true, "Frequency": 31250000, "SymbolRate": 5120, "PowerLevel": 41.5, "Modulation": "atdma", "ProfileID31": "", "Modulation31": "", "Frequency31": ""}
+  ],
+  "Device/Hosts/Hosts": [
+    {"uid": 117, "Alias": "cpe-117", "PhysAddress": "02:00:00:00:00:01", "IPAddress": "192.168.0.18", "AddressSource": "DHCP", "HostName": "host-1", "UserHostName": "Device 1", "UserFriendlyName": "", "Active": true, "InterfaceType": "WiFi", "Layer1Interface": "Device/WiFi/Radios/Radio[RADIO5G]", "AssociatedDevice": "Device/WiFi/AccessPoints/AccessPoint[Alias='VID1']/AssociatedDevices/AssociatedDevice[MACAddress='02:00:00:00:00:01']", "DetectedDeviceType": "Smartphone", "ActiveLastChange": "2026-12-04T18:42:25+0200", "IPv4Addresses": [{"uid": 1, "IPAddress": "192.168.0.18", "Active": true}]},
+    {"uid": 118, "Alias": "cpe-118", "PhysAddress": "02:00:00:00:00:02", "IPAddress": "192.168.0.13", "AddressSource": "DHCP", "HostName": "host-2", "UserHostName": "Device 2", "UserFriendlyName": "", "Active": true, "InterfaceType": "WiFi", "Layer1Interface": "Device/WiFi/Radios/Radio[RADIO5G]", "AssociatedDevice": "Device/WiFi/AccessPoints/AccessPoint[Alias='VID1']/AssociatedDevices/AssociatedDevice[MACAddress='02:00:00:00:00:02']", "DetectedDeviceType": "Smartphone", "ActiveLastChange": "2026-12-04T18:42:01+0200", "IPv4Addresses": [{"uid": 1, "IPAddress": "192.168.0.13", "Active": true}]},
+    {"uid": 120, "Alias": "cpe-120", "PhysAddress": "02:00:00:00:00:03", "IPAddress": "192.168.0.5", "AddressSource": "DHCP", "HostName": "host-3", "UserHostName": "Device 3", "UserFriendlyName": "", "Active": true, "InterfaceType": "WiFi", "Layer1Interface": "Device/WiFi/Radios/Radio[RADIO5G]", "AssociatedDevice": "Device/WiFi/AccessPoints/AccessPoint[Alias='VID1']/AssociatedDevices/AssociatedDevice[MACAddress='02:00:00:00:00:03']", "DetectedDeviceType": "NAS", "ActiveLastChange": "2026-11-13T04:54:48+0200", "IPv4Addresses": [{"uid": 1, "IPAddress": "192.168.0.5", "Active": true}]},
+    {"uid": 71, "Alias": "cpe-71", "PhysAddress": "02:00:00:00:00:04", "IPAddress": "192.168.0.7", "AddressSource": "DHCP", "HostName": "host-4", "UserHostName": "Device 4", "UserFriendlyName": "", "Active": true, "InterfaceType": "Ethernet", "Layer1Interface": "Device/Ethernet/Interfaces/Interface[PHY1]", "AssociatedDevice": "", "DetectedDeviceType": "Smartphone", "ActiveLastChange": "2026-11-12T05:01:33+0200", "IPv4Addresses": [{"uid": 1, "IPAddress": "192.168.0.7", "Active": true}]},
+    {"uid": 122, "Alias": "cpe-122", "PhysAddress": "02:00:00:00:00:05", "IPAddress": "192.168.0.2", "AddressSource": "STATIC", "HostName": "", "UserHostName": "", "UserFriendlyName": "", "Active": true, "InterfaceType": "Unknown", "Layer1Interface": "", "AssociatedDevice": "", "DetectedDeviceType": "", "ActiveLastChange": "2026-11-12T04:54:15+0200", "IPv4Addresses": [{"uid": 1, "IPAddress": "192.168.0.2", "Active": true}]},
+    {"uid": 1, "Alias": "cpe-1", "PhysAddress": "02:00:00:00:00:06", "IPAddress": "", "AddressSource": "NONE", "HostName": "", "UserHostName": "", "UserFriendlyName": "Friendly 6", "Active": false, "InterfaceType": "Ethernet", "Layer1Interface": "", "AssociatedDevice": "", "DetectedDeviceType": "", "ActiveLastChange": "2026-06-17T20:45:07+0200", "IPv4Addresses": []},
+    {"uid": 2, "Alias": "cpe-2", "PhysAddress": "02:00:00:00:00:07", "IPAddress": "", "AddressSource": "NONE", "HostName": "", "UserHostName": "Device 7", "UserFriendlyName": "Friendly 7", "Active": false, "InterfaceType": "Ethernet", "Layer1Interface": "", "AssociatedDevice": "", "DetectedDeviceType": "Smartphone", "ActiveLastChange": "2025-07-19T12:23:19+0200", "IPv4Addresses": []}
+  ],
+  "Device/WiFi/Radios": [
+    {"uid": 1, "Enable": true, "Status": "UP", "Alias": "RADIO2G4", "Name": "Device/WiFi/Radios/Radio[RADIO2G4]", "OperatingFrequencyBand": "2_4GHZ", "Channel": 8, "OperatingChannelBandwidth": "20MHZ", "OperatingStandards": "g,n", "AutoChannelEnable": false},
+    {"uid": 2, "Enable": true, "Status": "UP", "Alias": "RADIO5G", "Name": "Device/WiFi/Radios/Radio[RADIO5G]", "OperatingFrequencyBand": "5GHZ", "Channel": 40, "OperatingChannelBandwidth": "40MHZ", "OperatingStandards": "a,n,ac", "AutoChannelEnable": false}
+  ],
+  "Device/WiFi/SSIDs": [
+    {"uid": 1, "Enable": true, "Status": "UP", "Alias": "WL_PRIV", "Name": "Device/WiFi/SSIDs/SSID[WL_PRIV]", "SSID": "Home WiFi", "LowerLayers": "Device/WiFi/Radios/Radio[RADIO2G4]", "BSSID": "02:00:00:00:10:01"},
+    {"uid": 2, "Enable": true, "Status": "UP", "Alias": "WL_VIDEO_5G", "Name": "Device/WiFi/SSIDs/SSID[WL_VIDEO_5G]", "SSID": "Home WiFi", "LowerLayers": "Device/WiFi/Radios/Radio[RADIO5G]", "BSSID": "02:00:00:00:10:02"},
+    {"uid": 3, "Enable": false, "Status": "DOWN", "Alias": "WL_GUEST", "Name": "Device/WiFi/SSIDs/SSID[WL_GUEST]", "SSID": "Guest WiFi", "LowerLayers": "Device/WiFi/Radios/Radio[RADIO2G4]", "BSSID": "02:00:00:00:10:03"},
+    {"uid": 4, "Enable": false, "Status": "DOWN", "Alias": "WL_GUEST_5G", "Name": "Device/WiFi/SSIDs/SSID[WL_GUEST_5G]", "SSID": "Guest WiFi", "LowerLayers": "Device/WiFi/Radios/Radio[RADIO5G]", "BSSID": "02:00:00:00:10:04"},
+    {"uid": 5, "Enable": true, "Status": "UP", "Alias": "WL_VIDEO_5G_BH", "Name": "Device/WiFi/SSIDs/SSID[WL_VIDEO_5G_BH]", "SSID": "Backhaul", "LowerLayers": "Device/WiFi/Radios/Radio[RADIO5G]", "BSSID": "02:00:00:00:10:05"}
+  ],
+  "Device/WiFi/AccessPoints/AccessPoint[@uid=1]/Alias": "PRIV0",
+  "Device/WiFi/AccessPoints/AccessPoint[@uid=2]/Alias": "VID1",
+  "Device/WiFi/AccessPoints/AccessPoint[@uid=3]/Alias": "GUEST1",
+  "Device/WiFi/AccessPoints/AccessPoint[@uid=4]/Alias": "GUEST3",
+  "Device/WiFi/AccessPoints/AccessPoint[@uid=5]/Alias": "VID1_BH",
+  "Device/WiFi/AccessPoints/AccessPoint[Alias='PRIV0']/AssociatedDevices": [
+    {"uid": 1, "MACAddress": "02:00:00:00:00:03", "Active": false, "SignalStrength": -57, "Noise": 0, "SNR": -57, "LastDataDownlinkRate": 130000, "LastDataUplinkRate": 1000, "OperatingStandard": "n"},
+    {"uid": 6, "MACAddress": "02:00:00:00:00:02", "Active": false, "SignalStrength": -43, "Noise": 0, "SNR": 0, "LastDataDownlinkRate": 6000, "LastDataUplinkRate": 6000, "OperatingStandard": "n"}
+  ],
+  "Device/WiFi/AccessPoints/AccessPoint[Alias='VID1']/AssociatedDevices": [
+    {"uid": 1, "MACAddress": "02:00:00:00:00:03", "Active": true, "SignalStrength": -49, "Noise": 0, "SNR": -49, "LastDataDownlinkRate": 130000, "LastDataUplinkRate": 130000, "OperatingStandard": "n"},
+    {"uid": 2, "MACAddress": "02:00:00:00:00:01", "Active": true, "SignalStrength": -53, "Noise": 0, "SNR": -53, "LastDataDownlinkRate": 130000, "LastDataUplinkRate": 130000, "OperatingStandard": "n"},
+    {"uid": 3, "MACAddress": "02:00:00:00:00:02", "Active": true, "SignalStrength": -45, "Noise": 0, "SNR": -45, "LastDataDownlinkRate": 400000, "LastDataUplinkRate": 6000, "OperatingStandard": "ac"},
+    {"uid": 5, "MACAddress": "02:00:00:00:00:0A", "Active": true, "SignalStrength": -65, "Noise": 0, "SNR": -65, "LastDataDownlinkRate": 360000, "LastDataUplinkRate": 6000, "OperatingStandard": "ac"}
+  ],
+  "Device/WiFi/AccessPoints/AccessPoint[Alias='GUEST1']/AssociatedDevices": [],
+  "Device/WiFi/AccessPoints/AccessPoint[Alias='GUEST3']/AssociatedDevices": [],
+  "Device/WiFi/AccessPoints/AccessPoint[Alias='VID1_BH']/AssociatedDevices": []
+}

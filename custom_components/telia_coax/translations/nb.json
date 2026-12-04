@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Koble til Telia koax-ruter",
+        "description": "For Telias kabel-TV-rutere (koaks), som Sagemcom F@st 3890 v3 fra Get. Bruk samme innlogging som på ruterens nettside.",
+        "data": {
+          "host": "IP-adresse",
+          "username": "Brukernavn",
+          "password": "Passord"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Logg inn på Telia koax-ruteren på nytt",
+        "description": "Ruteren på {host} godtok ikke det lagrede brukernavnet eller passordet.",
+        "data": {
+          "username": "Brukernavn",
+          "password": "Passord"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Feil brukernavn eller passord",
+      "too_many_attempts": "Ruteren avviser innlogging akkurat nå (for mange forsøk eller økter). Vent litt og prøv igjen",
+      "cannot_connect": "Klarte ikke koble til ruteren",
+      "no_access": "Innloggingen virket, men denne brukeren kan ikke lese ruterens status. Bruk ruterens admin-bruker",
+      "unexpected_response": "Ruteren ga et uventet svar. Fastvaren kan være annerledes. Se loggen for detaljer",
+      "unknown": "Uventet feil. Se loggen for detaljer"
+    },
+    "abort": {
+      "already_configured": "Denne ruteren er allerede satt opp",
+      "reauth_successful": "Innloggingen er oppdatert"
+    }
+  }
+}

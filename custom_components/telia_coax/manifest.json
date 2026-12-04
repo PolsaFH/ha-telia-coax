@@ -1,0 +1,11 @@
+{
+  "domain": "telia_coax",
+  "name": "Telia Coax Router",
+  "codeowners": ["@PolsaFH"],
+  "config_flow": true,
+  "documentation": "https://github.com/PolsaFH/ha-telia-coax",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/PolsaFH/ha-telia-coax/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
